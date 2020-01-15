@@ -27,6 +27,9 @@
 <br> * 2/3 users has developed their business 2 years ago (small-med business), while 1 user started the business since 6 months ago (small business)
 <br> * 2/3 users has saved their product list using laptop (excel app, or gsheet), while 1 user listed down the products in the book
 <br> * Based on the result, multiple products feature can be useful for some users.
+<br> User will use bulk upload, if:
+<br> - They want to add a lot of products to the platform at once
+<br> - They already have the item list in spreadsheet file (excel)
 
 **User Persona**
 <br> - >18 years old
@@ -42,10 +45,22 @@ While setting up his store, he would like to add products to the platform. He ha
 <br><br> For now, Aldi doesn't have an admin yet, and must divide his time to manage his business.
 He hopes that he can add all of the products quickly at once.
 
-User's Pain Point
+**User's Pain Point**
 <br> - Needs a lot of time to add multiple products, especially when there are so many products that need to be added
 <br> User has to add all of the products one by one.
 <br> - Needs time to change the details from several products
 <br> User has to find the product from the product list, and change the detail one by one.
 
- 
+**User Requirement**
+<br> - Provide a way to add multiple items at once
+<br> - Provide a way to notify user whether the adding process would be successful or not
+
+Desk Research
+<br>Tokopedia
+![](https://drive.google.com/file/d/1Rttee9mjKcP_MiAJZ5OzI01QxlhReXzl/view?usp=sharing)
+<br> There are 2 ways adding products to the platform; Add product, or Add at once
+When user chooses "Add at once", user can upload the products in spreadsheet file (.xlsx)
+<br> There is spreadsheet format, so user can download the format, and fill the format based on the data.
+<br> Max. rows of product that can be add in 1 file: 150 rows (To prevent the error potential)
+
+
