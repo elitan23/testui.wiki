@@ -7,11 +7,14 @@
 ## Validate the Ideation/Hypothesis
 <br> Do the users need the bulk upload? What kind of users that need the feature?
 <br>
-<br> To validate the ideation, I decided to take short interview to 3 certain users (already sold something; online, offline, the users picked randomly)
+<br> To validate the ideation, I decided to take short interview to 3 certain users (already sell something; online, offline, the users picked randomly)
 
 <br>
-- Pernah berjualan sebelumnya? melalui apa?
-- Produk apa yang dijual?
-- Berapa banyak varian dan jumlah produk yang dijual?
-- Kira2 berapa banyak jumlah produk yang terjual setiap bulannya?
-- Bagaimana data produk disimpan? (secara fisik, atau digital)
+<br> - Have ever sell the products before? How is it?
+<br> - What kind of product do you sell?
+<br> - How many variants of products that you sell?
+<br> - How large the business is?
+<br> - How do you save the product list? (using laptop, or book)
+
+### Result of Interview
+<br> * 
