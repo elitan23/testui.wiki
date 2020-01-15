@@ -82,3 +82,40 @@ Shopify
 - User waits the uploading process
 - User sees the uploaded result 
 - The products have been added to the system
+
+<br>
+<br> Case 2: 
+<br> User chooses the wrong format file. Assume that the user already has the file with the correct template, but the user chooses another file (mistakenly chooses the file). 
+<br> Steps:
+- User chooses “Product” menu
+- User clicks “Add Product”, then clicks “Multiple Products”
+- User fills the values using the template, and reviews the values
+- User clicks “Choose File”, then selects the file
+- User clicks “Upload”
+- Due to incorrect format type, user gets the error message: “Wrong file extension. Please upload the .csv, .xlsx file.“
+- User chooses the correct file 
+- User waits the uploading process
+- User sees the uploaded result 
+- The products have been added to the system
+
+<br>
+<br> Case 3: 
+<br> User already downloaded the template, but he forgot to fill some values, and fill the values incorrectly. Instead of revising the file first, he uploads the file to the platform. 
+<br> Steps:
+- User chooses “Product” menu
+- User clicks “Add Product”, then clicks “Multiple Products”
+- User fills the values using the template
+- User clicks “Choose File”, then selects the file
+- User clicks “Upload”
+- User waits the uploading process
+- Due to missing values, user gets the error message: “Please fix incorrect values, then re-upload the file.“
+- User reviews the incorrect and missing values 
+- User revises the files
+- User chooses the correct file 
+- User waits the uploading process
+- User sees the uploaded result 
+- The products have been added to the system
+
+**Prototyping URL**
+https://invis.io/7CVK45Q4ZWS
+
