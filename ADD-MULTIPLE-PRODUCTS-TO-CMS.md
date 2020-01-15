@@ -55,12 +55,30 @@ He hopes that he can add all of the products quickly at once.
 <br> - Provide a way to add multiple items at once
 <br> - Provide a way to notify user whether the adding process would be successful or not
 
-Desk Research
+**Desk Research**
 <br>Tokopedia
-![](https://drive.google.com/file/d/1Rttee9mjKcP_MiAJZ5OzI01QxlhReXzl/view?usp=sharing)
 <br> There are 2 ways adding products to the platform; Add product, or Add at once
 When user chooses "Add at once", user can upload the products in spreadsheet file (.xlsx)
 <br> There is spreadsheet format, so user can download the format, and fill the format based on the data.
 <br> Max. rows of product that can be add in 1 file: 150 rows (To prevent the error potential)
 
+<br>
+<br>
+Shopify
+<br> Shopify provides 2 ways to add the products to the platform; "Import" or "Add product"
+<br> When user chooses "Import", user can choose file, and upload the file (.csv)
+<br> There is a sample CSV template to see an example of the format required
 
+**User Flows**
+<br> Case 1: 
+<br> User would like to add multiple products at once to the system. Assume this is the first time for him. The products can be added successfully. 
+<br> Steps:
+- User chooses “Product” menu
+- User clicks “Add Product”, then clicks “Multiple Products”
+- User downloads the template 
+- User fills the values using the template, and reviews the values
+- User clicks “Choose File”, then selects the file
+- User clicks “Upload”
+- User waits the uploading process
+- User sees the uploaded result 
+- The products have been added to the system
