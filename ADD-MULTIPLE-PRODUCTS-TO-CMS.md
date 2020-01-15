@@ -36,10 +36,16 @@
 <br> - User understand the tech; can learn and adapt the tech
 
 **User's Problem in Real Case**
-Aldi has developed his fashion business through Instagram since 2 years ago. Currently, the number of products in his shop has reached > 200 clothes, and sells more than 600 clothes per month. Due to high demand, Aldi wants to expand his business in another platforms.
-<br> Now, he wants to try the instant online store platform; Sirclo.
+<br> Aldi has developed his fashion business through Instagram since 2 years ago. Currently, the number of products in his shop has reached > 200 clothes, and sells more than 600 clothes per month. Due to high demand, Aldi wants to expand his business in another platforms.
+<br><br> Now, he wants to try the instant online store platform; Sirclo.
 While setting up his store, he would like to add products to the platform. He has to move his product; one by one; from excel to CMS platform.
-<br> For now, Aldi doesn't have an admin yet, and must divide his time to manage his business.
+<br><br> For now, Aldi doesn't have an admin yet, and must divide his time to manage his business.
 He hopes that he can add all of the products quickly at once.
+
+User's Pain Point
+<br> - Needs a lot of time to add multiple products, especially when there are so many products that need to be added
+<br> User has to add all of the products one by one.
+<br> - Needs time to change the details from several products
+<br> User has to find the product from the product list, and change the detail one by one.
 
  
