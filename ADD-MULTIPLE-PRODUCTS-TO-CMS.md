@@ -1,16 +1,16 @@
-# USER PROBLEM, VALIDATION, INTERVIEW
+### USER PROBLEM, VALIDATION, INTERVIEW
 
 **Ideation/Hypothesis (from Eli)**
 <br> Create "bulk upload", so user can upload **a lot of product at once**
 <br> To make the process of adding products faster, user can **upload all the products in 1 single file**.
 
-## User Goal
+**User Goal**
 <br> User can upload multiple products at once.
 
-## User Problem
+**User Problem**
 <br> It takes time for user to add a lot of products to the platform.
 
-## Validate the Ideation/Hypothesis
+**Validate the Ideation/Hypothesis**
 <br> Do the users need the bulk upload? What kind of users that need the feature?
 <br>
 <br> To validate the ideation, I decided to take short interview to 3 certain users (already sell something; online, offline, the users picked randomly)
@@ -20,7 +20,7 @@
 <br> - How large the business is?
 <br> - How do you save the product list? (using laptop, or book)
 
-### Result of Interview
+**Result of Interview**
 <br> * 2/3 users sell their products through store and Instagram, while 1 user sells the products through marketplace
 <br> * The products that they sell; (1) Clothes, (2) Handphone Accessories, (3) Oil for motorbike and cars
 <br> * 2/3 users already have > 100 products, while 1 user only has 30 products
@@ -28,13 +28,18 @@
 <br> * 2/3 users has saved their product list using laptop (excel app, or gsheet), while 1 user listed down the products in the book
 <br> * Based on the result, multiple products feature can be useful for some users.
 
-## User Persona
+**User Persona**
 <br> - >18 years old
 <br> - User has started the business (might be online; in another platform, or offline)
 <br> - User has a lot of product catalogue in excel sheet
 <br> - User would like to expand the business (small-mid business)
 <br> - User understand the tech; can learn and adapt the tech
 
-
+**User's Problem in Real Case**
+Aldi has developed his fashion business through Instagram since 2 years ago. Currently, the number of products in his shop has reached > 200 clothes, and sells more than 600 clothes per month. Due to high demand, Aldi wants to expand his business in another platforms.
+<br> Now, he wants to try the instant online store platform; Sirclo.
+While setting up his store, he would like to add products to the platform. He has to move his product; one by one; from excel to CMS platform.
+<br> For now, Aldi doesn't have an admin yet, and must divide his time to manage his business.
+He hopes that he can add all of the products quickly at once.
 
  
